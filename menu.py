@@ -16,14 +16,14 @@ class Menu:
     def get_user_choice(self):
         choice = input("Please enter your choice (1-5): ")
         return choice
-    
+
     def handle_choice(self, choice):
         if choice == '1':
             sender = input("Enter sender address: ")
             receiver = input("Enter receiver address: ")
             amount = float(input("Enter amount: "))
             self.blockchain.add_transaction(sender, receiver, amount)
-            print("Transaction added to the mempool.")
+            print("Transaction has been added to the mempool.")
         elif choice == '2':
             print("\nCurrent Blockchain:")
             for i, block in enumerate(self.blockchain.chain):
